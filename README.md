@@ -5,8 +5,10 @@
 By **Kabilan Ramachandran** — FP&A Analyst / Senior Accountant · MSc Business Analysis · CIMA in progress (Management Case Study level) · 7+ years UAE & Sri Lanka finance
 Category: FP&A & Forecasting · Tools: Python, pandas
 
+> One view: headline numbers, chart, insight. Code below.
+
 ![Driver-Based Budget Model (Contribution per Unit) — dashboard summary from sample data](outputs/dashboard.png)
-*Dashboard computed from this project's synthetic sample data by running the code — KPI cards, chart and detail view. Not real company results.*
+*Sample data only: every figure above was computed by running this project.*
 
 ![Driver-Based Budget Model (Contribution per Unit) — chart from sample data](outputs/chart.png)
 *Chart computed from this project's synthetic sample data by running the code — not real company results.*
