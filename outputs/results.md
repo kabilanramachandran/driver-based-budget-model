@@ -6,12 +6,12 @@
 ## Headline metrics
 
 - **Segments compared:** 6
-- **Weighted-average KPI:** 48.9078
+- **Weighted-average Contribution per unit (AED):** 48.9078
 - **Best segment:** Product B
-- **Best KPI:** 62.835
+- **Highest Contribution per unit (AED):** 62.835
 - **Weakest segment:** Product C
-- **Weakest KPI:** 22.4222
-- **Best-to-weakest gap:** 40.4128
+- **Lowest Contribution per unit (AED):** 22.4222
+- **Contribution per unit (AED) range:** 40.4128
 - **Segments above weighted average:** 3
 - **Total contribution_aed:** 19635077.74
 - **Total units_sold:** 401470.94
